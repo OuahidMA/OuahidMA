@@ -28,7 +28,7 @@ well as web app infrastructures for vulnerabilities before adversaries do.
 
 ---
 
-### Full-Stack Engineering
+### Full-Stack Development
 
 <p align="center">
   <a href="https://skillicons.dev">
