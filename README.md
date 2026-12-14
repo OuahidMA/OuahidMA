@@ -7,7 +7,8 @@
 </p>
 
 <p align="center">
-  Bridging software engineering and offensive security across the entire development lifecycle — from architecture and implementation to exploit research and remediation. Building resilient systems by understanding how they break, then fixing them before anyone else does.
+  Pentester & FUll-Stack Developer with an ability to build modern, secure web applications and pentest external and Internal active directory networks, as
+well as web app infrastructures for vulnerabilities before adversaries do.
 </p>
 
 ---
@@ -39,13 +40,13 @@
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&title_color=7c3aed&text_color=4f46e5&icon_color=2563eb&bg_color=ffffff,0&hide_border=true&hide_rank=false" alt="stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&title_color=7c3aed&text_color=4f46e5&bg_color=ffffff,0&hide_border=true" alt="top langs" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=OuahidMA&layout=compact&title_color=7c3aed&text_color=4f46e5&bg_color=ffffff,0&hide_border=true" alt="top langs" />
 </p>
 
 ---
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&text=YOUR_USERNAME&fontSize=32&fontAlign=50&fontAlignPadding=60&fontColor=ffffff&animation=twinkling&gradient=2563EB,4F46E5,7C3AED,C026D3,E11D48" width="100%" alt="footer wave" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&text=OuahidMA&fontSize=32&fontAlign=50&fontAlignPadding=60&fontColor=ffffff&animation=twinkling&gradient=2563EB,4F46E5,7C3AED,C026D3,E11D48" width="100%" alt="footer wave" />
 </p>
 
 <p align="center">
