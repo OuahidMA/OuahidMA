@@ -32,7 +32,7 @@ well as web app infrastructures for vulnerabilities before adversaries do.
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=python,c,php,js,nodejs,express,html,css,mysql,postgres,mongodb,git,linux,docker" />
+    <img src="https://skillicons.dev/icons?i=python,c,php,js,nodejs,express,html,css,mysql,postgres,mongodb,git,linux,vim,docker" />
   </a>
 </p>
 
@@ -45,10 +45,8 @@ well as web app infrastructures for vulnerabilities before adversaries do.
 
 ---
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&text=OuahidMA&fontSize=32&fontAlign=50&fontAlignPadding=60&fontColor=ffffff&animation=twinkling&gradient=2563EB,4F46E5,7C3AED,C026D3,E11D48" width="100%" alt="footer wave" />
-</p>
+
 
 <p align="center">
-  <b>Full-Cycle Security Developer</b> · Software Engineering + Offensive Security · <i>OuahidMA</i>
+  <b>Full-Cycle Security Developer</b> · Offensive Security + Full-Stack Developer · <i>OuahidMA</i>
 </p>
