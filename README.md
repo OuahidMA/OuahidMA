@@ -3,11 +3,11 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=22&duration=4000&pause=1000&color=2563EB,4F46E5,7C3AED,C026D3,E11D48&center=true&v=true&width=435&lines=Full-Cycle+Security+Engineer;Offensive+Security+Specialist;Full-Stack+Developer" alt="typing" />
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=22&duration=4000&pause=1000&color=2563EB,4F46E5,7C3AED,C026D3,E11D48&center=true&v=true&width=435&lines=Full-Cycle+Security+Developer;Offensive+Security+Specialist;Full-Stack+Developer" alt="typing" />
 </p>
 
 <p align="center">
-  Pentester & FUll-Stack Developer with an ability to build modern, secure web applications and pentest external and Internal active directory networks, as
+  Pentester & Full-Stack Developer with an ability to build modern, secure web applications and pentest external and Internal active directory networks, as
 well as web app infrastructures for vulnerabilities before adversaries do.
 </p>
 
@@ -50,5 +50,5 @@ well as web app infrastructures for vulnerabilities before adversaries do.
 </p>
 
 <p align="center">
-  <b>Full-Cycle Security Engineer</b> · Software Engineering + Offensive Security · <i>OuahidMA</i>
+  <b>Full-Cycle Security Developer</b> · Software Engineering + Offensive Security · <i>OuahidMA</i>
 </p>
