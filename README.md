@@ -45,9 +45,23 @@ well as web app infrastructures for vulnerabilities before adversaries do.
 
 ---
 
-<p align="center">
-  <img src="assets/banner.svg" alt="OuahidMA" width="100%">
-</p>
+<svg xmlns="http://www.w3.org/2000/svg" width="663" height="144" viewBox="0 0 663 144" role="img" aria-label="OuahidMA">
+<title>OuahidMA</title>
+<style>.sh{animation:sh 3s ease-in-out 0s infinite}@keyframes sh{0%{transform:translateX(0)}60%,100%{transform:translateX(1061px)}}@media (prefers-reduced-motion:reduce){.rv,.sh,.fl{animation:none}.sh{opacity:0}}</style>
+<defs>
+<linearGradient id="g" gradientUnits="userSpaceOnUse" x1="24" y1="0" x2="638.4" y2="0"><stop offset="0.000" stop-color="#00d2ff"/><stop offset="0.500" stop-color="#3a7bd5"/><stop offset="1.000" stop-color="#00f5a0"/></linearGradient>
+
+<linearGradient id="s" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="0.5" stop-color="#fff" stop-opacity="0.85"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<clipPath id="t"><text font-family='ui-monospace,SFMono-Regular,Menlo,Consolas,"DejaVu Sans Mono",monospace' font-size="16" xml:space="preserve"><tspan x="24" y="37.1" textLength="614.4" lengthAdjust="spacingAndGlyphs"> ██████╗ ██╗   ██╗ █████╗ ██╗  ██╗██╗██████╗ ███╗   ███╗ █████╗ </tspan><tspan x="24" y="53.1" textLength="614.4" lengthAdjust="spacingAndGlyphs">██╔═══██╗██║   ██║██╔══██╗██║  ██║██║██╔══██╗████╗ ████║██╔══██╗</tspan><tspan x="24" y="69.1" textLength="614.4" lengthAdjust="spacingAndGlyphs">██║   ██║██║   ██║███████║███████║██║██║  ██║██╔████╔██║███████║</tspan><tspan x="24" y="85.1" textLength="614.4" lengthAdjust="spacingAndGlyphs">██║   ██║██║   ██║██╔══██║██╔══██║██║██║  ██║██║╚██╔╝██║██╔══██║</tspan><tspan x="24" y="101.1" textLength="614.4" lengthAdjust="spacingAndGlyphs">╚██████╔╝╚██████╔╝██║  ██║██║  ██║██║██████╔╝██║ ╚═╝ ██║██║  ██║</tspan><tspan x="24" y="117.1" textLength="614.4" lengthAdjust="spacingAndGlyphs"> ╚═════╝  ╚═════╝ ╚═╝  ╚═╝╚═╝  ╚═╝╚═╝╚═════╝ ╚═╝     ╚═╝╚═╝  ╚═╝</tspan></text></clipPath>
+<clipPath id="r"><rect class="rv" x="0" y="0" width="663" height="144"/></clipPath>
+</defs>
+
+<g clip-path="url(#r)"><g clip-path="url(#t)">
+<rect x="0" y="0" width="663" height="144" fill="url(#g)"/>
+<rect class="sh" x="-232" y="0" width="199" height="144" fill="url(#s)"/>
+</g></g>
+
+</svg>
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:E11D48,25:C026D3,50:7C3AED,75:4F46E5,100:2563EB&section=footer&reversal=false&textBg=false&fontSize=70&fontAlign=50&fontAlignY=50&animation=fadeIn&rotate=0&strokeWidth=0&descSize=20&descAlign=50&descAlignY=60" width="100%" alt="footer wave" />
