@@ -32,7 +32,7 @@ well as web app infrastructures for vulnerabilities before adversaries do.
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=python,c,php,js,nodejs,express,html,css,mysql,postgres,mongodb,git,linux,vim,docker" />
+    <img src="https://skillicons.dev/icons?i=python,c,php,js,nodejs,express,html,css,mysql,postgres,mongodb,git,linux,vim,bash,neovim,powershell,vscodium,docker" />
   </a>
 </p>
 
