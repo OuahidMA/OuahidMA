@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?font=Fantasy&size=22&duration=4000&pause=1000&color=2563EB,4F46E5,7C3AED,C026D3,E11D48&center=true&v=true&width=435&lines=Full-Cycle+Security+Developer;Offensive+Security+Specialist;Full-Stack+Developer" alt="typing" />
+  <img src="https://readme-typing-svg.demolab.com/?font=Share+Tech+Mono&size=24&duration=4000&pause=1000&color=2563EB,4F46E5,7C3AED,C026D3,E11D48&center=true&vCenter=true&width=560&lines=Full-Cycle+Security+Developer;Offensive+Security+Specialist;Full-Stack+Developer&v=2" alt="typing" />
 </p>
 
 <p align="center">
