@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 60" width="640" height="60">
+  <defs>
+    <linearGradient id="roleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E11D48" />
+      <stop offset="25%" stop-color="#C026D3" />
+      <stop offset="50%" stop-color="#7C3AED" />
+      <stop offset="75%" stop-color="#4F46E5" />
+      <stop offset="100%" stop-color="#2563EB" />
+    </linearGradient>
+    <clipPath id="slotClip">
+      <rect x="0" y="6" width="640" height="48" />
+    </clipPath>
+  </defs>
+
+  <style>
+    .role {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 24px;
+      font-weight: 700;
+      letter-spacing: 1.5px;
+      fill: url(#roleGrad);
+      opacity: 0;
+    }
+
+    .r1 { animation: slideSlot 9s infinite ease-in-out 0s; }
+    .r2 { animation: slideSlot 9s infinite ease-in-out 3s; }
+    .r3 { animation: slideSlot 9s infinite ease-in-out 6s; }
+
+    @keyframes slideSlot {
+      0%   { opacity: 0; transform: translateY(26px); }
+      6%   { opacity: 1; transform: translateY(0px); }
+      28%  { opacity: 1; transform: translateY(0px); }
+      34%  { opacity: 0; transform: translateY(-26px); }
+      100% { opacity: 0; transform: translateY(-26px); }
+    }
+  </style>
+
+  <g clip-path="url(#slotClip)">
+    <text x="50%" y="38" text-anchor="middle" class="role r1">Full-Cycle Security Developer</text>
+    <text x="50%" y="38" text-anchor="middle" class="role r2">Offensive Security Specialist</text>
+    <text x="50%" y="38" text-anchor="middle" class="role r3">Full-Stack Developer</text>
+  </g>
+</svg>
