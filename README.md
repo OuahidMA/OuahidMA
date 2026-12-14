@@ -46,6 +46,10 @@ well as web app infrastructures for vulnerabilities before adversaries do.
 ---
 
 <p align="center">
+  <img src="assets/banner.svg" alt="OuahidMA" width="100%">
+</p>
+
+<p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:E11D48,25:C026D3,50:7C3AED,75:4F46E5,100:2563EB&section=footer&reversal=false&textBg=false&fontSize=70&fontAlign=50&fontAlignY=50&animation=fadeIn&rotate=0&strokeWidth=0&descSize=20&descAlign=50&descAlignY=60" width="100%" alt="footer wave" />
 </p>
 
