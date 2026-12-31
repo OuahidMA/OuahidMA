@@ -35,12 +35,12 @@ well as web app infrastructures for vulnerabilities before adversaries do.
 </p>
 
 ---
-
+<!--
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=OuahidMA&show_icons=true&title_color=7c3aed&text_color=4f46e5&icon_color=2563eb&bg_color=ffffff,0&hide_border=true&hide_rank=false" alt="stats" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=OuahidMA&layout=compact&title_color=7c3aed&text_color=4f46e5&bg_color=ffffff,0&hide_border=true" alt="top langs" />
 </p>
-
+-->
 ---
 
 <p align="center">
